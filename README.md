@@ -1,6 +1,6 @@
 # JPDBMLEditor
 
-[English README is here](README.en.md) ｜ **[サイト・ダウンロード](https://junpeiwada.github.io/JPDBMLEditor/)**
+[English README is here](README.en.md) ｜ **[サイト・ダウンロード](https://junpeiwada.com/JPDBMLEditor/)**
 
 [DBML](https://dbml.dbdiagram.io/home)（Database Markup Language）のデスクトップビューア/エディタです。Tauri 製です。
 
@@ -22,7 +22,7 @@
 
 ## インストール
 
-[ダウンロードページ](https://junpeiwada.github.io/JPDBMLEditor/#download)から OS を選んでダウンロードできます。
+[ダウンロードページ](https://junpeiwada.com/JPDBMLEditor/#download)から OS を選んでダウンロードできます。
 [Releases ページ](https://github.com/Junpeiwada/JPDBMLEditor/releases/latest)から直接選ぶこともできます。
 
 | OS | ファイル | 備考 |
